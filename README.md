@@ -3,6 +3,7 @@
 **A production-quality Laravel 12 web application for tracking daily support team activities.**
 
 Submitted by: Manuel Bartimeus
+
 Stack: Laravel 12 · PHP 8.3+ · MySQL · Blade · Tailwind CSS · Alpine.js · Chart.js
 
 ---
