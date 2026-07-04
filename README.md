@@ -1,13 +1,13 @@
-# 📋 Daily Applications Support Activity Tracking System
+# Daily Applications Support Activity Tracking System
 
 **A production-quality Laravel 12 web application for tracking daily support team activities.**
 
-Built by: Npontu Technologies
+Submitted by: Manuel Bartimeus
 Stack: Laravel 12 · PHP 8.3+ · MySQL · Blade · Tailwind CSS · Alpine.js · Chart.js
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 
@@ -42,7 +42,7 @@ Open http://localhost:8000 in your browser.
 
 ---
 
-## 🔐 Demo Credentials
+## Demo Credentials
 
 | Role | Email | Password |
 |------|-------|----------|
@@ -53,7 +53,7 @@ Open http://localhost:8000 in your browser.
 
 ---
 
-## 🗄️ Database Configuration
+## Database Configuration
 
 Edit `.env` to match your MySQL setup:
 
@@ -68,9 +68,9 @@ DB_PASSWORD=          # Leave empty for XAMPP default
 
 ---
 
-## ✨ Features
+## Features
 
-### 🏠 Dashboard
+### Dashboard
 - Today's completion rate (percentage + progress bar)
 - Stats cards: Total Activities, Done, Pending, No Update
 - 7-day completion trend line chart (Chart.js)
@@ -80,7 +80,7 @@ DB_PASSWORD=          # Leave empty for XAMPP default
 - Top contributors leaderboard (last 30 days)
 - Dark mode toggle (persisted in localStorage)
 
-### ✏️ Daily Updates
+### Daily Updates
 - All active activities grouped by category
 - Color-coded status indicators (green = done, amber = pending, gray = not updated)
 - One-click update modal with animated radio status selection
@@ -88,14 +88,14 @@ DB_PASSWORD=          # Leave empty for XAMPP default
 - Auto-captures: personnel name, email, department, date, time
 - Character count for remark field
 
-### 🔄 Handover Dashboard
+### Handover Dashboard
 - Date filters: Today, Yesterday, Custom Date
 - Summary cards with completion statistics
 - Activity status list with colored left-border indicators
 - **Timeline View**: chronological update feed with persona avatars
 - Print-to-PDF button for handover sheet
 
-### 📊 Reports
+### Reports
 - Filter by: date range, personnel, activity, status
 - Summary cards: total, done, pending, completion %
 - Personnel breakdown with progress bars
@@ -103,26 +103,26 @@ DB_PASSWORD=          # Leave empty for XAMPP default
 - **Export to PDF** (DomPDF — styled landscape report)
 - **Export to Excel** (Maatwebsite — styled workbook)
 
-### 🗂️ Activities
+### Activities
 - Full CRUD (admin only for create/edit/delete)
 - Category filter
 - Priority badges (Critical, High, Medium, Low)
 - Active/Inactive toggle
 - Soft-enable: inactive activities hidden from daily updates
 
-### 👥 User Management (Admin only)
+### User Management (Admin only)
 - Create/Edit/Delete users
 - Role assignment (Admin / Support)
 - Avatar initials display
 - Total updates count per user
 - Password change (optional on edit)
 
-### 🔍 Global Search
+### Global Search
 - Search across: activities, updates (by remark/personnel), users
 - Results grouped by type with counts
 - Minimum 2-character threshold
 
-### 📜 Audit Logs (Admin only)
+### Audit Logs (Admin only)
 - Every create/update/delete is recorded
 - Before/after JSON diff (expandable)
 - IP address and user agent tracking
@@ -130,7 +130,7 @@ DB_PASSWORD=          # Leave empty for XAMPP default
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 ```
 app/
@@ -168,7 +168,7 @@ routes/
 
 ---
 
-## 🛡️ Security
+## Security
 
 | Feature | Implementation |
 |---|---|
@@ -185,7 +185,7 @@ routes/
 
 ---
 
-## 📦 Packages
+## Packages
 
 | Package | Purpose |
 |---|---|
@@ -195,7 +195,7 @@ routes/
 
 ---
 
-## 🎨 Design System
+## Design System
 
 - **Primary Color**: Indigo/Violet (`#6366f1` / `#7c3aed`)
 - **Success**: Emerald (`#10b981`)
@@ -206,7 +206,7 @@ routes/
 
 ---
 
-## 📁 Seeded Data
+## Seeded Data
 
 - **4 users**: 1 admin + 3 support personnel
 - **15 activities**: Real-world support tasks (SMS, Backup, Server Health, API Validation, etc.)
@@ -214,7 +214,7 @@ routes/
 
 ---
 
-## 🔧 Artisan Commands
+## Artisan Commands
 
 ```bash
 # Re-seed fresh data
